@@ -38,3 +38,6 @@ Payments: /api/payments
 - The order must belong to the authenticated user
 - The selected payment gateway must exist and be active
 - Orders with existing payments cannot be deleted
+
+## Postman
+https://documenter.getpostman.com/view/37979971/2sBXinJWRT
